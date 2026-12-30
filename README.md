@@ -15,6 +15,8 @@
 
 ### Free to use
 
+- [LLM invoice checker](https://aquawoodx.com/llm-invoice-checker/): compare a usage log with an invoice in your browser. Files aren't uploaded.
+- [Why LiteLLM spend doesn't match your invoice](https://aquawoodx.com/guides/litellm-spend-mismatch/)
 - [LLM cost calculator](https://aquawoodx.com/llm-cost-calculator/)
 - [Guides with checklists and sources](https://aquawoodx.com/guides/)
 - [Short answers to common questions](https://aquawoodx.com/answers/)
